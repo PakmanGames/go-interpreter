@@ -10,6 +10,25 @@ Use go formatter to format overwrite file
 gofmt -w filename.go
 ```
 
+Build everything
+
+```bash
+go build ./...
+```
+
+Test everything
+
+```bash
+go test ./...
+```
+
+Test specific package
+
+```bash
+go test -v ./lexer/
+```
+
+
 ## Lexer
 
 "Tokenizes" source code  
